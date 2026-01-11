@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Horizon</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Event Horizon</h1>
+    <p>Manage and explore upcoming events</p>
+</header>
+
+<main class="container">
+
+    <section class="controls">
+        <input type="text" id="searchInput" placeholder="Search by event name or date">
+    </section>
+
+    <section id="eventList" class="event-list">
+        <!-- Events will appear here -->
+    </section>
+
+    <section class="form-section">
+        <h2>Add New Event</h2>
+
+        <form id="eventForm">
+            <input type="text" id="eventName" placeholder="Event Name">
+            <input type="date" id="eventDate">
+            <textarea id="eventDescription" placeholder="Event Description"></textarea>
+            <button type="submit">Add Event</button>
+            <p id="warningMessage" class="warning"></p>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>Developed by Asmajadoon © <span id="year"></span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
